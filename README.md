@@ -33,10 +33,10 @@ Saya berfokus pada pengembangan sistem yang efisien, arsitektur yang skalabel, s
 ## 🧬 Languages Used Across My Repositories
 
 <!-- LANGUAGES:START -->
-- **TypeScript**: 40.1%
+- **TypeScript**: 40.0%
 - **Jupyter Notebook**: 17.2%
 - **PHP**: 10.0%
-- **JavaScript**: 9.7%
+- **JavaScript**: 9.8%
 - **HTML**: 7.2%
 - **Svelte**: 5.4%
 - **CSS**: 2.8%
