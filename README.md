@@ -33,19 +33,19 @@ Saya berfokus pada pengembangan sistem yang efisien, arsitektur yang skalabel, s
 ## 🧬 Languages Used Across My Repositories
 
 <!-- LANGUAGES:START -->
-- **TypeScript**: 30.3%
-- **JavaScript**: 22.1%
-- **Jupyter Notebook**: 12.1%
-- **CSS**: 9.9%
-- **HTML**: 8.8%
+- **TypeScript**: 30.0%
+- **JavaScript**: 22.6%
+- **Jupyter Notebook**: 12.0%
+- **CSS**: 9.7%
+- **HTML**: 9.3%
 - **PHP**: 7.0%
 - **Svelte**: 3.8%
-- **Dart**: 2.0%
+- **Dart**: 1.9%
 - **Hack**: 0.7%
 - **Python**: 0.6%
 - **Kotlin**: 0.5%
-- **C++**: 0.5%
 - **Go**: 0.4%
+- **C++**: 0.4%
 - **CMake**: 0.4%
 - **Astro**: 0.4%
 - **Makefile**: 0.2%
