@@ -35,7 +35,7 @@ Saya berfokus pada pengembangan sistem yang efisien, arsitektur yang skalabel, s
 <!-- LANGUAGES:START -->
 - **PHP**: 25.8%
 - **TypeScript**: 22.8%
-- **JavaScript**: 18.1%
+- **JavaScript**: 18.2%
 - **Jupyter Notebook**: 9.1%
 - **HTML**: 8.8%
 - **CSS**: 7.7%
