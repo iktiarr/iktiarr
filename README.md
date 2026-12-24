@@ -42,8 +42,8 @@ Saya berfokus pada pengembangan sistem yang efisien, arsitektur yang skalabel, s
 - **Svelte**: 2.8%
 - **Dart**: 2.0%
 - **Hack**: 0.8%
+- **TeX**: 0.6%
 - **C++**: 0.5%
-- **TeX**: 0.5%
 - **CMake**: 0.4%
 - **Kotlin**: 0.4%
 - **Python**: 0.4%
